@@ -1,6 +1,6 @@
 [build]
-  command = "NITRO_PRESET=static npm run build"
-  publish = ".output/public"
+  command = "npm run build"
+  publish = "dist"
 
 [[redirects]]
   from = "/*"
