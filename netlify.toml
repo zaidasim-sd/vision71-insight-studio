@@ -1,5 +1,5 @@
 [build]
-  command = "npm run build"
+  command = "NITRO_PRESET=static npm run build"
   publish = ".output/public"
 
 [[redirects]]
