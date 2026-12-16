@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+
+- Keep this reference dashboard self-contained: typed synthetic datasets live in source modules, shared dashboard chrome serves TanStack file routes, and reporting interactions remain client-side because the demo must work without a backend or external data service.
